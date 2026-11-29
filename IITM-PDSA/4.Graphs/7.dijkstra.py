@@ -10,7 +10,8 @@ def dijkstra(adlist, v):
         v = [i for i in adlist if not visited[i] and distance[i] == min_dis][0]
         visited[v] = True
         for i in adlist[v]:
-            distance[i] = min(adlist[v][i]+distance[v],distance[i])
+            if not visited[i]:
+                distance[i] = min(adlist[v][i]+distance[v],distance[i])
     return distance
 ad_list = {
     'A': {'B': 2, 'D': 10},
