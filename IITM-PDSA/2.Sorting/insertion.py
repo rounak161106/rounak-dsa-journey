@@ -1,6 +1,6 @@
 #This is an inplace sorting and it is stable    
 arr = eval(input("Enter a list to sort : "))
-print("After sorting :",arr)
+print("Before sorting :",arr)
 for i in range(1,len(arr)):
     j = i
     while(j>0 and arr[j] < arr[j-1]):
