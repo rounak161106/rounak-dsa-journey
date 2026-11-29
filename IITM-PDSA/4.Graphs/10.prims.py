@@ -1,3 +1,4 @@
+# O(n2)
 def nbr(adlist):
     visited = {i:False for i in adlist}
     nbr = {i:-1 for i in adlist}
