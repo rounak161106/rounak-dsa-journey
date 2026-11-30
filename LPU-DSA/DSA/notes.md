@@ -61,3 +61,23 @@ getLast() – It returns the value of the element from the end of the Deque.
 Hashtable<Integer, String> myTable = new Hashtable<>();
 // usage : myTable.get(key), myTable.containsKey(key), myTable.put(key,value), myTable.remove(key), mytable.clear() which deletes all the enteries of the table
 ``` 
+## Binary Trees & Binary Search Trees
+### Properties of Binary Trees
+- Maximum no. of nodes at level l of a binary tree is : 2^(l-1)
+- Maximum no. of nodes in a binary tree with l levels is : 2^l - 1
+- Minimum Height of a binary tree with n nodes is : log2(n+1)
+
+### Types of binary trees : 
+- Full binary tree : Every node has $0$ or $2$ children. Leaves do not have to be on the same level, and levels do not have to be filled left-to-right.
+- Complete binary tree: Every level is completely filled except possibly the last, which is filled from left to right. A full tree is not automatically complete (for example, a right-heavy chain of 2-child subtrees where deeper leaves sit to the right).
+- Perfect binary tree: All internal nodes have $2$ children and all leaves are at the exact same level (total nodes $= 2^h - 1$).
+- Depth of a tree is the no. of edges between the root and the leaf node of the tree.
+
+### Traversal in a tree
+#### DFS
+![alt text](image.png)
+## Trick to solve binary tree questions and recursion :
+- The trick to unlocking almost every tree problem is what people call the Recursive Leap of Faith. Instead of tracing the whole tree, just stand at the root node and act like a lazy manager:
+- Handle the empty case: If node == null, there's nothing here, so return 0.
+- Delegate the work: Assume findHeight(node.left) magically gives you the exact height of the left side, and findHeight(node.right) magically gives you the exact height of the right side. Don't trace how they do it—just trust them.
+- Do your tiny piece of work: Take whichever side is taller (Math.max) and add 1 for yourself.

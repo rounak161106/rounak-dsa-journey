@@ -12,7 +12,7 @@ def bfs(ad_list, v):
     queue = deque()
     queue.append(v)
 
-    while queue:
+    while queue: 
         curr_vertex = queue.popleft()
         for i in ad_list[curr_vertex]:
             if not visited[i]:
