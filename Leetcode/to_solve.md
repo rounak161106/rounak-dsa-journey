@@ -2,9 +2,9 @@ Set 1: Warm-Up (Building Pattern Recognition)
 733. Flood Fill
 
 200. Number of Islands
---
-547. Number of Provinces
 
+547. Number of Provinces
+---
 994. Rotting Oranges
 
 207. Course Schedule
