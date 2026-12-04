@@ -43,10 +43,9 @@ def findTheCity(n: int, edges: list[list[int]], distanceThreshold: int) -> int:
         for j in range(n):
             if matrix[i][j] > 0 and matrix[i][j] <= distanceThreshold:
                 count += 1
-        print(i, count)
         if count <= min_vertex_length:
             min_vertex_length = count
             min_vertex = i
     return min_vertex
 
-print(findTheCity([[0,1,2],[0,4,8],[1,2,3],[1,4,2],[2,3,1],[3,4,1]]))
+print(findTheCity(5, [[0,1,2],[0,4,8],[1,2,3],[1,4,2],[2,3,1],[3,4,1]],2))
