@@ -1,10 +1,6 @@
 class Node:
     def __init__(self, value = None):
-<<<<<<< Updated upstream:IITM-PDSA/3.DataStructures/1.linkedlist.py
         self.value = value
-=======
-        self.value = value 
->>>>>>> Stashed changes:IITM-PDSA/3.DataStructures/linkedlist.py
         self.next = None
 
     def append(self, value):
@@ -69,8 +65,4 @@ head.delete(30)
 head.delete(40)
 head.delete(40)
 
-<<<<<<< Updated upstream:IITM-PDSA/3.DataStructures/1.linkedlist.py
 print(head)
-=======
-print(head)
->>>>>>> Stashed changes:IITM-PDSA/3.DataStructures/linkedlist.py
