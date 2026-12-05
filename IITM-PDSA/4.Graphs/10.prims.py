@@ -26,6 +26,7 @@ mst_graph = {
     'E': {'B': 8, 'C': 5, 'D': 9, 'F': 4},
     'F': {'C': 7, 'E': 4}
 }
+<<<<<<< Updated upstream
 print(nbr(mst_graph))
 
 ## Heap version
@@ -71,3 +72,6 @@ graph = {
 }
 
 print(prim(graph, 'A'))  # Output: 10
+=======
+print(nbr(mst_graph))
+>>>>>>> Stashed changes
